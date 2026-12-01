@@ -1,70 +1,55 @@
 ## Hi, I'm Sebastian 👋
 
-- 🎓 BSc Computing Student at Birkbeck, University of London
-- 💻 Building full-stack applications with JavaScript, React, and Node.js
-- 🚀 Passionate about building practical software, solving problems, and continuously improving my skills
+Final-year **BSc Computing** student at **Birkbeck, University of London** (evening programme), with an **IT apprenticeship** behind me. I build full-stack and data applications, and I run my own Linux server.
+
+🔍 **Open to entry-level roles in IT Support / Service Desk and Junior Software Engineering** (London, full-time, available alongside evening study).
 
 ---
 
-🔭 **Current Focus**  
-- Building full-stack applications with JavaScript
-- Strengthening Data Structures & Algorithms knowledge through LeetCode
-- Developing software engineering best practices
-- Seeking Software Engineering Internship opportunities
+### 🚀 Featured projects
+
+#### 🌿 [Desert Hope](https://github.com/Messtiso/DesertHope) – satellite monitoring of desert irrigation
+Automatically detects centre-pivot farm fields in nine years of Sentinel-1/2 satellite data using computer vision (Canny edges + Hough circle transform), then scores each field's vegetation health and projects decline on an interactive map.
+`Python` `xarray` `scikit-image` `Streamlit` `Folium` `pytest`
+
+#### 📓 [InnerNote](https://github.com/Messtiso/InnerNote) – journaling with transparent mood insights
+Full-stack journaling app that runs sentiment analysis on each entry and shows *why*: the score and the words that drove it, plus a mood dashboard. REST API with validation and automated tests.
+`React` `Node.js` `Express` `MongoDB Atlas` `GitHub Actions`
+
+#### 🖥️ Home Server – self-hosted Ubuntu server *(in progress – repo goes public when complete)*
+Hardened Ubuntu Server (SSH keys only, UFW, Fail2ban, automatic updates) hosting my apps in Docker behind an Nginx reverse proxy with HTTPS, plus nightly backups and uptime alerts.
+`Linux` `Docker` `Nginx` `Let's Encrypt` `Bash`
+
+#### 📦 [MultySell](https://github.com/Messtiso/MultySell) – resale inventory CLI
+Command-line tool for tracking clothing listings and sales across Vinted, Depop and other platforms, with layered architecture and a tested service layer.
+`Python` `SQLite` `pytest`
+
+#### More
+[QuizTime](https://github.com/Messtiso/QuizTime) (JavaScript quiz app, [live](https://messtiso.github.io/QuizTime/)) · [Madrid Travel Guide](https://github.com/Messtiso/Madrid-travel-guide) ([live](https://messtiso.github.io/madrid-travel-guide/)) · [London Cafés Guide](https://github.com/Messtiso/London-cafe-guide)
 
 ---
 
-🚀 **Featured Projects**
+### 🛠️ Skills
 
-### [InnerNote](https://github.com/Messtiso/InnerNote)
-
-A journaling web application that provides mood insights through sentiment analysis.
-
-Tech Stack: React, Node.js, Express, MongoDB Atlas
-
-### [QuizTime](https://github.com/Messtiso/QuizTime)
-
-Interactive quiz platform focused on learning and revision.
-
-Tech Stack: JavaScript, HTML, CSS
-
-### [MultySell](https://github.com/Messtiso/MultySale)
-
-Inventory management application for tracking products across multiple selling platforms.
-
-Tech Stack: Python, SQLite
+**Languages:** Python, JavaScript, SQL, HTML/CSS
+**Frontend:** React, Vite
+**Backend:** Node.js, Express, REST APIs
+**Data:** xarray, NumPy, pandas, scikit-image, Streamlit
+**Databases:** MongoDB, SQLite
+**Infrastructure & IT:** Linux (Ubuntu Server), Docker, Nginx, Bash, networking, SSH, firewalls (UFW)
+**Practices:** Git, GitHub Actions CI, automated testing (pytest, node:test)
+**Languages spoken:** English and Spanish (bilingual)
 
 ---
 
-🌱 **Currently Learning**
-- Data Structures & Algorithms
-- System Design Fundamentals
-- Backend Development
-- Software Engineering Best Practices
+### 🌱 Currently
+
+- Building and documenting my home server
+- Practising data structures & algorithms on LeetCode
+- Learning TypeScript (migrating InnerNote)
 
 ---
 
-🛠️ **Technologies**  
+### 📫 Contact
 
-Languages: JavaScript, Python, SQL, PHP
-
-Frontend: React, HTML, CSS
-
-Backend: Node.js, Express.js, REST APIs
-
-Database: MongoDB, SQLite
-
-Tools: Git, GitHub, VS Code, MongoDB Atlas
-
----
-
-👯 **I’m looking to collaborate on**  
-- Open Source Projects
-- Beginner-Friendly Development Projects
-- Hackathons and Student Projects
-
----
-
-📫 **How to reach me**  
-- LinkedIn: www.linkedin.com/in/sebastian-restrepo-017b8b270  
-- Email: sebastianpaladinesargote@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sebastian-restrepo-017b8b270) · sebastianpaladinesargote@gmail.com
